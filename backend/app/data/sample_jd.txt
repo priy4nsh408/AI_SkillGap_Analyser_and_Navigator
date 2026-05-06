@@ -1,0 +1,40 @@
+Senior Backend Python Developer
+
+Company Overview:
+We are looking for a highly motivated Backend Python Developer to join our engineering team. The candidate should have strong backend development experience, API development skills, cloud deployment knowledge, and containerization experience.
+
+Required Skills:
+- Python
+- FastAPI
+- REST API
+- PostgreSQL
+- Docker
+- Kubernetes
+- AWS
+- Git
+- Linux
+- CI/CD
+
+Preferred Skills:
+- Redis
+- MongoDB
+- Machine Learning
+- NLP
+- TensorFlow
+
+Responsibilities:
+- Build scalable backend APIs using FastAPI
+- Design database schemas and optimize queries
+- Deploy applications using Docker and Kubernetes
+- Work with AWS cloud infrastructure
+- Implement authentication and authorization
+- Collaborate with frontend developers
+- Maintain CI/CD pipelines
+- Write clean and maintainable code
+
+Qualifications:
+- Bachelor’s degree in Computer Science or related field
+- Strong understanding of backend systems
+- Experience with microservices architecture
+- Good debugging and problem-solving skills
+- Familiarity with Agile development methodologies
